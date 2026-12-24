@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Contact form</title>
+
+  <script defer src="script.js"></script>
+
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1 class="card__title"> Contact Us </h1>
+      <form class="card__form" novalidate>
+
+        <fieldset class="form__fieldset--1">
+          <legend class="form__legend--first"> Provide the names </legend>
+          <div>
+            <label for="firstName" class="form__label"> First Name <span class="star" aria-hidden="true"> * </span> </label>
+            <input 
+              type="text" 
+              name="firstName" 
+              id="firstName" 
+              autocomplete="given-name" 
+              autocapitalize="words" 
+              aria-describedby="firstNameError"
+              placeholder=""
+              required>
+            <span id="firstNameError" class="form__firstName-error"></span>
+          </div>
+          <div>
+            <label for="lastName" class="form__label"> Last Name <span class="star" aria-hidden="true"> * </span> </label>
+            <input
+              type="text" 
+              name="lastName" 
+              id="lastName" 
+              autocomplete="family-name" 
+              autocapitalize="words" 
+              aria-describedby="lastNameError"
+              required>
+            <span id="lastNameError" class="form__lastName-error"></span>
+          </div>
+        </fieldset>
+
+        <div class="form__email">
+          <label for="email" class="form__label"> Email Address <span class="star" aria-hidden="true"> * </span> </label>
+          <input 
+            type="email" 
+            name="email" 
+            id="email" 
+            autocomplete="email" 
+            autocapitalize="off"
+            spellcheck="false"
+            aria-describedby="emailError"
+            maxlength="100"
+            required>
+          <span id="emailError" class="form__email-error"></span>
+        </div>
+
+        <fieldset class="form__fieldset--2">
+          <legend class="form__legend"> Query Type <span class="star" aria-hidden="true"> * </span> </legend>
+          <label class="form__radio-label">
+            <input 
+              type="radio"
+              name="type" 
+              value="general" 
+              class="sr-only"
+              aria-describedby="radioError"
+              required>
+            <span class="form__radio-circle"></span>
+            General Enquiry
+          </label>
+          <label class="form__radio-label">
+            <input 
+              type="radio" 
+              name="type" 
+              value="support" 
+              class="sr-only"
+              required>
+            <span class="form__radio-circle"></span>
+            Support Request
+          </label>
+          <span id="radioError" class="form__radio-error"></span>
+        </fieldset>
+
+        <div class="form__message">
+          <label for="message" class="form__label"> Message <span class="star" aria-hidden="true"> * </span> </label>
+          <textarea 
+            name="message" 
+            id="message" 
+            autocapitalize="sentences"
+            wrap="soft"
+            spellcheck="true"
+            maxlength="550"
+            aria-describedby="messageError"
+            required></textarea>
+          <span id="messageError" class="form__message-error"></span>
+        </div>
+        
+        <div class="form__checkbox">
+          <label class="form__checkbox-label">
+            <input 
+              type="checkbox" 
+              id="checkbox"
+              aria-describedby="checkboxError"
+              class="sr-only"
+              required>
+            <span class="form__checkbox-box"></span>
+             I consent to being contacted by the team <span class="star" aria-hidden="true"> * </span> 
+          </label>
+          <span id="checkboxError" class="form__checkbox-error"></span>
+        </div>
+
+        <button class="form__btn" type="submit"> Submit </button>
+      </form>
+
+      <div class="card__success" aria-live="polite">
+        <div class="card__success-header">
+          <img src="assets/images/icon-success-check.svg" alt="" class="success-header__icon">
+          <h2 class="success-header__title" tabindex="-1"> Message Sent! </h2>
+        </div>
+        <p class="card__success-desc">
+          Thanks for completing the form. We'll be in touch soon!
+        </p>
+      </div>
+    </article>
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="attribution__link">Frontend Mentor</a>. 
+    Coded by <a href="#" target="_blank" class="attribution__link">IIIRNBY</a>.
+  </footer>
+</body>
+</html>

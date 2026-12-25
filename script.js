@@ -45,9 +45,9 @@ email.addEventListener('input', () => {
 });
 
 const radioGroup = Array.from(radio);
-radioGroup.forEach((radio) => {
-    radio.addEventListener('input', () => {
-        if (radioGroup.some(radio => radio.checked)) {
+radioGroup.forEach((element) => {
+    element.addEventListener('elementinput', () => {
+        if (radioGroup.some(element => element.checked)) {
             radioError.textContent = '';
             radioError.className = 'form__radio-error';
         } else {
@@ -90,7 +90,7 @@ form.addEventListener('submit', function(event) {
         showEmailError();
         isTrue = false;
     }
-    if (!radioGroup.some(r => r.checked)) {
+    if (!radioGroup.some(el => el.checked)) {
         showRadioError();
         isTrue = false;
     }
@@ -140,7 +140,7 @@ function showEmailError() {
 }
 
 function showRadioError() {
-    if (!radioGroup.some(r => r.checked)) {
+    if (!radioGroup.some(el => el.checked)) {
         radioError.textContent = 'Please select a query type';
     }
 }
@@ -164,7 +164,7 @@ formBtn.addEventListener('click', () => {
     });
 });
 
-function resetBtn(btn) {
+function resetBtn() {
     form.reset();
     document.activeElement.blur();
 }

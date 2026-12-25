@@ -15,8 +15,8 @@ This is a solution to the [Contact form challenge on Frontend Mentor](https://ww
 
 ### Links
 
-- [Solution URL:](https://your-solution-url.com)
-- [Live Site URL:](https://your-live-site-url.com)
+- [Solution URL:](#)
+- [Live Site URL:](https://iiirnby.github.io/Contact-Form/)
 
 ## My process
 
@@ -61,10 +61,10 @@ At the moment, my primary focus is on accessibility.
 
 ### Useful resources
 
-- [Client-side form validation](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation) - An article that’s a great help for setting up custom validation
-- [Basic native form controls](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Basic_native_form_controls) - An article that will help you get comfortable with the basic controls of a native form
+- [Client-side form validation](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation) - An article that’s a great help for setting up custom validation.
+- [Basic native form controls](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Basic_native_form_controls) - An article that will help you get comfortable with the basic controls of a native form.
 
 ## Author
 
-- Website - [Contact form](https://www.your-site.com)
+- Website - [Contact form](https://iiirnby.github.io/Contact-Form/)
 - Frontend Mentor - [@IIIRNBY](https://www.frontendmentor.io/profile/IIIRNBY)

@@ -46,8 +46,8 @@ email.addEventListener('input', () => {
 
 const radioGroup = Array.from(radio);
 radioGroup.forEach((element) => {
-    element.addEventListener('elementinput', () => {
-        if (radioGroup.some(element => element.checked)) {
+    element.addEventListener('input', () => {
+        if (radioGroup.some(r => r.checked)) {
             radioError.textContent = '';
             radioError.className = 'form__radio-error';
         } else {

@@ -126,6 +126,8 @@ textarea:user-invalid { border-color: var(--Red); }
 .form__label:not(.form__label--last) { margin-block-end: 0.625rem; }
 .form__legend { margin-block-end: 0.9375rem; }
 
+.star { color: var(--Green-600); }
+
 .card {
     background-color: white;
     padding: clamp(1.25rem, 4vw, 2.5rem);
@@ -262,8 +264,6 @@ input:focus-visible + .form__checkbox-box {
     margin-inline-start: -1rem;
 }
 
-.star { color: var(--Green-600); }
-
 .form__btn {
     background-color: var(--Green-600);
     padding: clamp(0.9375rem, 3vw, 1.125rem);
@@ -366,7 +366,7 @@ input:focus-visible + .form__checkbox-box {
         width 0.3s ease;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 48rem) {
     .form__fieldset--1,
     .form__fieldset--2 {
         display: grid;
@@ -405,6 +405,7 @@ input:focus-visible + .form__checkbox-box {
     .form__btn { transition: none; }
     .attribution__link { transition: none; }
     .attribution__link:hover { letter-spacing: 0; }
+    .attribution__link::before { transition: none; }
     .attribution__link::before { display: none; }
 
     .card__success--open.card__success { animation: none; }
